@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="477" viewBox="0 0 1040 477" role="img" aria-label="OpsecOS Classic – neofetch">
+<rect x="1" y="1" width="1038" height="475" rx="19" fill="#0b1019" stroke="#313d51" stroke-width="2"/>
+<path d="M1 54H1039" stroke="#293749"/>
+<g font-family="DejaVu Sans Mono,Consolas,monospace" fill="#dbe8f9" font-size="21">
+<g font-size="15" font-weight="bold" letter-spacing="2"><text x="32" y="33" fill="#8dacf1">OPSECOS <tspan fill="#95a2b9">/ CLASSIC</tspan></text><text x="1008" y="33" text-anchor="end" fill="#9aaabe">01   /   NEOFETCH</text></g>
+<text x="32" y="96"><tspan fill="#63dfbe">root@opsecos</tspan><tspan fill="#92a5c1"> ~ # </tspan>neofetch</text>
+<text x="155.6" y="137" fill="#5282ef" font-size="17.5">++++++++++</text>
+<text x="113.2" y="157" fill="#5282ef" font-size="17.5">++++++++++++++++++</text>
+<text x="81.4" y="177" fill="#5282ef" font-size="17.5">+++++++++++</text>
+<text x="198" y="177" fill="#617696" font-size="17.5">..</text>
+<text x="219.2" y="177" fill="#cfdae9" font-size="17.5">===</text>
+<text x="251" y="177" fill="#617696" font-size="17.5">.</text>
+<text x="261.6" y="177" fill="#5282ef" font-size="17.5">+++++++</text>
+<text x="70.8" y="197" fill="#5282ef" font-size="17.5">++++++++++</text>
+<text x="176.79999999999998" y="197" fill="#cfdae9" font-size="17.5">===</text>
+<text x="208.6" y="197" fill="#ffb763" font-size="17.5">#######</text>
+<text x="282.79999999999995" y="197" fill="#617696" font-size="17.5">.</text>
+<text x="293.4" y="197" fill="#5282ef" font-size="17.5">+++++</text>
+<text x="60.2" y="217" fill="#5282ef" font-size="17.5">++++++++</text>
+<text x="145" y="217" fill="#617696" font-size="17.5">..</text>
+<text x="166.2" y="217" fill="#cfdae9" font-size="17.5">=</text>
+<text x="176.79999999999998" y="217" fill="#ffb763" font-size="17.5">#</text>
+<text x="187.4" y="217" fill="#fff" font-size="17.5">@</text>
+<text x="198" y="217" fill="#ffb763" font-size="17.5">#########</text>
+<text x="293.4" y="217" fill="#cfdae9" font-size="17.5">=</text>
+<text x="304" y="217" fill="#5282ef" font-size="17.5">+++++</text>
+<text x="49.6" y="237" fill="#5282ef" font-size="17.5">+</text>
+<text x="60.2" y="237" fill="#cfdae9" font-size="17.5">=</text>
+<text x="70.8" y="237" fill="#ffb763" font-size="17.5">#</text>
+<text x="81.4" y="237" fill="#cfdae9" font-size="17.5">========</text>
+<text x="166.2" y="237" fill="#ffb763" font-size="17.5">#############</text>
+<text x="304" y="237" fill="#5282ef" font-size="17.5">++++++</text>
+<text x="39" y="257" fill="#5282ef" font-size="17.5">++</text>
+<text x="60.2" y="257" fill="#cfdae9" font-size="17.5">=</text>
+<text x="70.8" y="257" fill="#ffb763" font-size="17.5">##########</text>
+<text x="176.79999999999998" y="257" fill="#cfdae9" font-size="17.5">===</text>
+<text x="208.6" y="257" fill="#ffb763" font-size="17.5">########</text>
+<text x="293.4" y="257" fill="#cfdae9" font-size="17.5">=</text>
+<text x="304" y="257" fill="#5282ef" font-size="17.5">+++++++</text>
+<text x="39" y="277" fill="#5282ef" font-size="17.5">++++</text>
+<text x="81.4" y="277" fill="#cfdae9" font-size="17.5">=</text>
+<text x="92" y="277" fill="#ffb763" font-size="17.5">###########</text>
+<text x="208.6" y="277" fill="#cfdae9" font-size="17.5">==</text>
+<text x="229.79999999999998" y="277" fill="#ffb763" font-size="17.5">#####</text>
+<text x="282.79999999999995" y="277" fill="#cfdae9" font-size="17.5">=</text>
+<text x="293.4" y="277" fill="#5282ef" font-size="17.5">++++++++</text>
+<text x="39" y="297" fill="#5282ef" font-size="17.5">+++++</text>
+<text x="92" y="297" fill="#617696" font-size="17.5">.</text>
+<text x="102.6" y="297" fill="#cfdae9" font-size="17.5">=</text>
+<text x="113.2" y="297" fill="#ffb763" font-size="17.5">############</text>
+<text x="240.4" y="297" fill="#cfdae9" font-size="17.5">====</text>
+<text x="282.79999999999995" y="297" fill="#5282ef" font-size="17.5">+++++++++</text>
+<text x="39" y="317" fill="#5282ef" font-size="17.5">+++++++</text>
+<text x="113.2" y="317" fill="#617696" font-size="17.5">.</text>
+<text x="123.8" y="317" fill="#cfdae9" font-size="17.5">=</text>
+<text x="134.39999999999998" y="317" fill="#ffb763" font-size="17.5">######</text>
+<text x="198" y="317" fill="#cfdae9" font-size="17.5">==</text>
+<text x="219.2" y="317" fill="#ffb763" font-size="17.5">#####</text>
+<text x="272.2" y="317" fill="#cfdae9" font-size="17.5">=</text>
+<text x="282.79999999999995" y="317" fill="#5282ef" font-size="17.5">+++++++++</text>
+<text x="39" y="337" fill="#5282ef" font-size="17.5">+++++++++</text>
+<text x="134.39999999999998" y="337" fill="#617696" font-size="17.5">.</text>
+<text x="145" y="337" fill="#ffb763" font-size="17.5">##</text>
+<text x="166.2" y="337" fill="#cfdae9" font-size="17.5">===</text>
+<text x="198" y="337" fill="#ffb763" font-size="17.5">########</text>
+<text x="282.79999999999995" y="337" fill="#5282ef" font-size="17.5">+++++++++</text>
+<text x="49.6" y="357" fill="#5282ef" font-size="17.5">++++++++</text>
+<text x="134.39999999999998" y="357" fill="#617696" font-size="17.5">.</text>
+<text x="145" y="357" fill="#ffb763" font-size="17.5">#############</text>
+<text x="282.79999999999995" y="357" fill="#cfdae9" font-size="17.5">=</text>
+<text x="293.4" y="357" fill="#5282ef" font-size="17.5">+++++++</text>
+<text x="60.2" y="377" fill="#5282ef" font-size="17.5">++++++</text>
+<text x="123.8" y="377" fill="#cfdae9" font-size="17.5">=</text>
+<text x="134.39999999999998" y="377" fill="#ffb763" font-size="17.5">###############</text>
+<text x="293.4" y="377" fill="#cfdae9" font-size="17.5">=</text>
+<text x="304" y="377" fill="#5282ef" font-size="17.5">+++++</text>
+<text x="81.4" y="397" fill="#5282ef" font-size="17.5">++++</text>
+<text x="123.8" y="397" fill="#617696" font-size="17.5">.</text>
+<text x="134.39999999999998" y="397" fill="#cfdae9" font-size="17.5">=</text>
+<text x="145" y="397" fill="#ffb763" font-size="17.5">#############</text>
+<text x="282.79999999999995" y="397" fill="#cfdae9" font-size="17.5">=</text>
+<text x="293.4" y="397" fill="#617696" font-size="17.5">.</text>
+<text x="304" y="397" fill="#5282ef" font-size="17.5">+++</text>
+<text x="102.6" y="417" fill="#5282ef" font-size="17.5">+++++</text>
+<text x="155.6" y="417" fill="#617696" font-size="17.5">..</text>
+<text x="176.79999999999998" y="417" fill="#cfdae9" font-size="17.5">=======</text>
+<text x="251" y="417" fill="#617696" font-size="17.5">.</text>
+<text x="261.6" y="417" fill="#5282ef" font-size="17.5">+++++</text>
+<text x="134.39999999999998" y="437" fill="#5282ef" font-size="17.5">+++++++++++++++</text>
+<text x="459" y="171" fill="#63dfbe" font-size="24">root@opsecos</text>
+<path d="M459 189h515" stroke="#374560"/>
+<text x="459" y="224" fill="#8dacf1" font-size="21">OS</text>
+<text x="605" y="224" fill="#dbe8f9" font-size="21">OpsecOS 0.7.1</text>
+<text x="459" y="256" fill="#8dacf1" font-size="21">Kernel</text>
+<text x="605" y="256" fill="#dbe8f9" font-size="21">7.3.7-1-virt</text>
+<text x="459" y="288" fill="#8dacf1" font-size="21">Uptime</text>
+<text x="605" y="288" fill="#dbe8f9" font-size="21">0h 12m</text>
+<text x="459" y="320" fill="#8dacf1" font-size="21">Pakiety</text>
+<text x="605" y="320" fill="#dbe8f9" font-size="21">322</text>
+<text x="459" y="352" fill="#8dacf1" font-size="21">CPU</text>
+<text x="605" y="352" fill="#dbe8f9" font-size="21">Virtual CPU (x86_64)</text>
+<text x="459" y="384" fill="#8dacf1" font-size="21">RAM</text>
+<text x="605" y="384" fill="#dbe8f9" font-size="21">612 / 4096 MiB</text>
+<text x="459" y="416" fill="#8dacf1" font-size="21">Zapis</text>
+<text x="605" y="416" fill="#dbe8f9" font-size="21">dysk programów</text>
+</g></svg>
