@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="394" viewBox="0 0 1040 394" role="img" aria-label="OpsecOS Classic – mullvad">
+<rect x="1" y="1" width="1038" height="392" rx="19" fill="#0b1019" stroke="#313d51" stroke-width="2"/>
+<path d="M1 54H1039" stroke="#293749"/>
+<g font-family="DejaVu Sans Mono,Consolas,monospace" fill="#dbe8f9" font-size="21">
+<g font-size="15" font-weight="bold" letter-spacing="2"><text x="32" y="33" fill="#8dacf1">OPSECOS <tspan fill="#95a2b9">/ CLASSIC</tspan></text><text x="1008" y="33" text-anchor="end" fill="#9aaabe">02   /   MULLVAD</text></g>
+<text x="32" y="96"><tspan fill="#63dfbe">root@opsecos</tspan><tspan fill="#92a5c1"> ~ # </tspan>mullvad</text>
+<text x="34" y="152" fill="#8dacf1" font-size="21">Miasto</text>
+<text x="58" y="187" fill="#dbe8f9" font-size="21">1. Warsaw</text>
+<text x="34" y="233" fill="#63dfbe" font-size="19">Numer pozycji lub q: 1</text>
+<path d="M430 132v225" stroke="#374560"/><text x="476" y="152" fill="#8dacf1" font-size="21">Serwer</text>
+<text x="476" y="195" fill="#ffb763" font-size="19">1. pl-waw-wg-001</text>
+<text x="476" y="231" fill="#dbe8f9" font-size="19">2. pl-waw-wg-002</text>
+<text x="476" y="267" fill="#dbe8f9" font-size="19">3. pl-waw-wg-003</text>
+<text x="476" y="303" fill="#dbe8f9" font-size="19">4. pl-waw-wg-101</text>
+<text x="746" y="195" fill="#dbe8f9" font-size="19">5. pl-waw-wg-102</text>
+<text x="746" y="231" fill="#dbe8f9" font-size="19">6. pl-waw-wg-103</text>
+<text x="746" y="267" fill="#dbe8f9" font-size="19">7. pl-waw-wg-201</text>
+<text x="746" y="303" fill="#dbe8f9" font-size="19">8. pl-waw-wg-202</text>
+<text x="476" y="354" fill="#63dfbe" font-size="19">Numer pozycji lub q:</text>
+<rect x="724" y="337" width="11" height="21" fill="#63dfbe"/></g></svg>
